@@ -1,0 +1,849 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2.sif to /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-12T18:22:39+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-12T18:22:39+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0: dandi validate (streaming) of Dandiset 000035 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000035 --output ./derivatives bash './code/run.sh' '.' '000035' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000035/draft/dandiset.yaml?versionId=f5996hN5bPQKGeLtCxVfy1qo2ZVGFtAW'"...
+2026-12-12T18:22:39+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.0.2"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000035 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-24_slice-20200406-slice-4_cell-20200406-sample-24_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-19_slice-20200406-slice-4_cell-20200406-sample-19_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-3_slice-20200406-slice-1_cell-20200406-sample-3_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-11_slice-20200406-slice-3_cell-20200406-sample-11_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-25_slice-20200406-slice-5_cell-20200406-sample-25_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-15_slice-20200406-slice-4_cell-20200406-sample-15_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-32_slice-20200406-slice-6_cell-20200406-sample-32_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-10_slice-20200406-slice-3_cell-20200406-sample-10_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-7_slice-20200406-slice-2_cell-20200406-sample-7_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-27_slice-20200406-slice-5_cell-20200406-sample-27_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-1_slice-20200406-slice-1_cell-20200406-sample-1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-2_slice-20200406-slice-1_cell-20200406-sample-2_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-20_slice-20200406-slice-4_cell-20200406-sample-20_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-6_slice-20200410-slice-1_cell-20200410-sample-6_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-26_slice-20200410-slice-3_cell-20200410-sample-26_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-29_slice-20200410-slice-3_cell-20200410-sample-29_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-5_slice-20200410-slice-1_cell-20200410-sample-5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-15_slice-20200410-slice-1_cell-20200410-sample-15_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-1_slice-20200410-slice-1_cell-20200410-sample-1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-10_slice-20200410-slice-1_cell-20200410-sample-10_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-21_slice-20200410-slice-2_cell-20200410-sample-21_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-2_slice-20200410-slice-1_cell-20200410-sample-2_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-22_slice-20200410-slice-2_cell-20200410-sample-22_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-13_slice-20200410-slice-1_cell-20200410-sample-13_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-30_slice-20200410-slice-3_cell-20200410-sample-30_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-17_slice-20200410-slice-2_cell-20200410-sample-17_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-27_slice-20200410-slice-3_cell-20200410-sample-27_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-18_slice-20200410-slice-2_cell-20200410-sample-18_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-11_slice-20200410-slice-1_cell-20200410-sample-11_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-4_slice-20200410-slice-1_cell-20200410-sample-4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-20_slice-20200410-slice-2_cell-20200410-sample-20_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-14_slice-20200410-slice-1_cell-20200410-sample-14_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-7_slice-20200410-slice-1_cell-20200410-sample-7_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-28_slice-20200410-slice-3_cell-20200410-sample-28_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-24_slice-20200410-slice-3_cell-20200410-sample-24_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-8_slice-20200410-slice-1_cell-20200410-sample-8_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-23_slice-20200410-slice-2_cell-20200410-sample-23_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-18_slice-20200407-slice-5_cell-20200407-sample-18_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-8_slice-20200407-slice-1_cell-20200407-sample-8_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-20_slice-20200407-slice-5_cell-20200407-sample-20_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-3_slice-20200407-slice-1_cell-20200407-sample-3_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-26_slice-20200407-slice-5_cell-20200407-sample-26_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-25_slice-20200407-slice-5_cell-20200407-sample-25_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-23_slice-20200407-slice-5_cell-20200407-sample-23_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-7_slice-20200407-slice-1_cell-20200407-sample-7_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-14_slice-20200407-slice-5_cell-20200407-sample-14_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-1_slice-20200407-slice-1_cell-20200407-sample-1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-2_slice-20200407-slice-1_cell-20200407-sample-2_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-4_slice-20200407-slice-1_cell-20200407-sample-4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-12_slice-20200407-slice-4_cell-20200407-sample-12_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-15_slice-20200407-slice-5_cell-20200407-sample-15_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-13_slice-20200407-slice-5_cell-20200407-sample-13_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-9_slice-20200407-slice-1_cell-20200407-sample-9_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-10_slice-20200407-slice-1_cell-20200407-sample-10_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-6_slice-20200407-slice-1_cell-20200407-sample-6_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-22_slice-20200407-slice-5_cell-20200407-sample-22_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-11_slice-20200407-slice-4_cell-20200407-sample-11_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-16_slice-20200407-slice-5_cell-20200407-sample-16_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-19_slice-20200407-slice-5_cell-20200407-sample-19_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-5_slice-20200407-slice-1_cell-20200407-sample-5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-21_slice-20200407-slice-5_cell-20200407-sample-21_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-21_slice-20200408-slice-4_cell-20200408-sample-21_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-6_slice-20200408-slice-2_cell-20200408-sample-6_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-19_slice-20200408-slice-4_cell-20200408-sample-19_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-24_slice-20200407-slice-5_cell-20200407-sample-24_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-3_slice-20200408-slice-1_cell-20200408-sample-3_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-17_slice-20200408-slice-3_cell-20200408-sample-17_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-24_slice-20200408-slice-4_cell-20200408-sample-24_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-12_slice-20200408-slice-3_cell-20200408-sample-12_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-5_slice-20200408-slice-2_cell-20200408-sample-5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-27_slice-20200408-slice-4_cell-20200408-sample-27_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-9_slice-20200408-slice-3_cell-20200408-sample-9_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-26_slice-20200408-slice-4_cell-20200408-sample-26_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-11_slice-20200408-slice-3_cell-20200408-sample-11_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-4_slice-20200408-slice-2_cell-20200408-sample-4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-14_slice-20200408-slice-3_cell-20200408-sample-14_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-28_slice-20200408-slice-4_cell-20200408-sample-28_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-23_slice-20200408-slice-4_cell-20200408-sample-23_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-2_slice-20200408-slice-1_cell-20200408-sample-2_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-7_slice-20200408-slice-2_cell-20200408-sample-7_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-8_slice-20200408-slice-3_cell-20200408-sample-8_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-15_slice-20200408-slice-3_cell-20200408-sample-15_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-1_slice-20200408-slice-1_cell-20200408-sample-1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-2_slice-20200409-slice-1_cell-20200409-sample-2_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-17_slice-20200409-slice-3_cell-20200409-sample-17_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-9_slice-20200409-slice-1_cell-20200409-sample-9_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-13_slice-20200408-slice-3_cell-20200408-sample-13_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-20_slice-20200408-slice-4_cell-20200408-sample-20_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-19_slice-20200409-slice-4_cell-20200409-sample-19_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-18_slice-20200408-slice-4_cell-20200408-sample-18_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-16_slice-20200408-slice-3_cell-20200408-sample-16_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-25_slice-20200408-slice-4_cell-20200408-sample-25_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-1_slice-20200409-slice-1_cell-20200409-sample-1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-10_slice-20200409-slice-2_cell-20200409-sample-10_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-13_slice-20200409-slice-2_cell-20200409-sample-13_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-6_slice-20200409-slice-1_cell-20200409-sample-6_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-14_slice-20200409-slice-2_cell-20200409-sample-14_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-3_slice-20200409-slice-1_cell-20200409-sample-3_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-12_slice-20200409-slice-2_cell-20200409-sample-12_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-5_slice-20200409-slice-1_cell-20200409-sample-5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-7_slice-20200409-slice-1_cell-20200409-sample-7_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-18_slice-20200409-slice-4_cell-20200409-sample-18_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-4_slice-20200409-slice-1_cell-20200409-sample-4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-11_slice-20200409-slice-2_cell-20200409-sample-11_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-8_slice-20200409-slice-1_cell-20200409-sample-8_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-20_slice-20200409-slice-4_cell-20200409-sample-20_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-15_slice-20200409-slice-3_cell-20200409-sample-15_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-13_slice-20200413-slice-2_cell-20200413-sample-13_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-15_slice-20200413-slice-2_cell-20200413-sample-15_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-19_slice-20200413-slice-2_cell-20200413-sample-19_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-17_slice-20200413-slice-2_cell-20200413-sample-17_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-11_slice-20200413-slice-2_cell-20200413-sample-11_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-12_slice-20200413-slice-2_cell-20200413-sample-12_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-16_slice-20200413-slice-2_cell-20200413-sample-16_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-8_slice-20200413-slice-2_cell-20200413-sample-8_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-7_slice-20200413-slice-2_cell-20200413-sample-7_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-14_slice-20200413-slice-2_cell-20200413-sample-14_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-9_slice-20200413-slice-2_cell-20200413-sample-9_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-20_slice-20200413-slice-3_cell-20200413-sample-20_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-3_slice-20200413-slice-1_cell-20200413-sample-3_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-18_slice-20200413-slice-2_cell-20200413-sample-18_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-10_slice-20200413-slice-2_cell-20200413-sample-10_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-5_slice-20200413-slice-1_cell-20200413-sample-5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-22_slice-20200413-slice-3_cell-20200413-sample-22_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-4_slice-20200413-slice-1_cell-20200413-sample-4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-1_slice-20200413-slice-1_cell-20200413-sample-1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-21_slice-20200413-slice-3_cell-20200413-sample-21_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-26_slice-20200414-slice-3_cell-20200414-sample-26_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-23_slice-20200413-slice-3_cell-20200413-sample-23_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-6_slice-20200413-slice-1_cell-20200413-sample-6_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-2_slice-20200413-slice-1_cell-20200413-sample-2_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-1_slice-20200414-slice-1_cell-20200414-sample-1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-17_slice-20200414-slice-3_cell-20200414-sample-17_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-13_slice-20200414-slice-3_cell-20200414-sample-13_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-22_slice-20200414-slice-3_cell-20200414-sample-22_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-3_slice-20200414-slice-1_cell-20200414-sample-3_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-19_slice-20200414-slice-3_cell-20200414-sample-19_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-24_slice-20200414-slice-3_cell-20200414-sample-24_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-15_slice-20200414-slice-3_cell-20200414-sample-15_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-2_slice-20200414-slice-1_cell-20200414-sample-2_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-27_slice-20200414-slice-3_cell-20200414-sample-27_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-18_slice-20200414-slice-3_cell-20200414-sample-18_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-14_slice-20200414-slice-3_cell-20200414-sample-14_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-23_slice-20200414-slice-3_cell-20200414-sample-23_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-21_slice-20200414-slice-3_cell-20200414-sample-21_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-4_slice-20200414-slice-1_cell-20200414-sample-4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-12_slice-20200414-slice-3_cell-20200414-sample-12_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-25_slice-20200414-slice-3_cell-20200414-sample-25_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-10_slice-20200414-slice-2_cell-20200414-sample-10_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-16_slice-20200414-slice-3_cell-20200414-sample-16_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-9_slice-20200414-slice-2_cell-20200414-sample-9_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-5_slice-20200414-slice-2_cell-20200414-sample-5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-7_slice-20200414-slice-2_cell-20200414-sample-7_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-11_slice-20200414-slice-2_cell-20200414-sample-11_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-6_slice-20200414-slice-2_cell-20200414-sample-6_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-8_slice-20200414-slice-2_cell-20200414-sample-8_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-4_slice-20200403-slice-1_cell-20200403-sample-4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-10_slice-20200403-slice-3_cell-20200403-sample-10_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-2_slice-20200403-slice-1_cell-20200403-sample-2_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-1_slice-20200403-slice-1_cell-20200403-sample-1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-3_slice-20200403-slice-1_cell-20200403-sample-3_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-11_slice-20200403-slice-3_cell-20200403-sample-11_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-16_slice-20200403-slice-4_cell-20200403-sample-16_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-8_slice-20200403-slice-2_cell-20200403-sample-8_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-12_slice-20200403-slice-4_cell-20200403-sample-12_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-14_slice-20200403-slice-4_cell-20200403-sample-14_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-6_slice-20200403-slice-2_cell-20200403-sample-6_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-21_slice-20200406-slice-4_cell-20200406-sample-21_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-5_slice-20200403-slice-2_cell-20200403-sample-5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-13_slice-20200403-slice-4_cell-20200403-sample-13_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-9_slice-20200403-slice-2_cell-20200403-sample-9_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-7_slice-20200403-slice-2_cell-20200403-sample-7_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-12_slice-20200406-slice-4_cell-20200406-sample-12_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-16_slice-20200406-slice-4_cell-20200406-sample-16_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-4_slice-20200406-slice-2_cell-20200406-sample-4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-28_slice-20200406-slice-6_cell-20200406-sample-28_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-23_slice-20200406-slice-4_cell-20200406-sample-23_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-31_slice-20200406-slice-6_cell-20200406-sample-31_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-13_slice-20200406-slice-4_cell-20200406-sample-13_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-30_slice-20200406-slice-6_cell-20200406-sample-30_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-6_slice-20200406-slice-2_cell-20200406-sample-6_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-5_slice-20200406-slice-2_cell-20200406-sample-5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-29_slice-20200406-slice-6_cell-20200406-sample-29_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-22_slice-20200406-slice-4_cell-20200406-sample-22_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000035/sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-17_slice-20200406-slice-4_cell-20200406-sample-17_icephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 185)
+Registered 185 of 185 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000035 (--missing-file-content=stream, -J 8) ===
+2026-12-12 18:22:48,251 [    INFO] Validating 185 files
+2026-12-12 18:23:01,582 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:23:04,413 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:05,673 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:23:05,708 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:23:05,976 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:23:06,324 [    INFO] [1/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-5_slice-20200407-slice-1_cell-20200407-sample-5_icephys.nwb: 1 issue
+2026-12-12 18:23:06,549 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:23:06,999 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:23:07,604 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:08,378 [    INFO] [2/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-20_slice-20200407-slice-5_cell-20200407-sample-20_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:08,924 [    INFO] [3/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-1_slice-20200407-slice-1_cell-20200407-sample-1_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:10,325 [    INFO] [4/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-18_slice-20200407-slice-5_cell-20200407-sample-18_icephys.nwb: 1 issue
+2026-12-12 18:23:10,400 [    INFO] [5/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-8_slice-20200407-slice-1_cell-20200407-sample-8_icephys.nwb: 1 issue
+2026-12-12 18:23:10,573 [    INFO] [6/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-25_slice-20200407-slice-5_cell-20200407-sample-25_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:12,562 [    INFO] [7/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-7_slice-20200407-slice-1_cell-20200407-sample-7_icephys.nwb: 1 issue
+2026-12-12 18:23:12,806 [    INFO] [8/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-10_slice-20200407-slice-1_cell-20200407-sample-10_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries009' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:18,748 [    INFO] [9/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-2_slice-20200407-slice-1_cell-20200407-sample-2_icephys.nwb: 1 issue
+2026-12-12 18:23:19,058 [    INFO] [10/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-23_slice-20200407-slice-5_cell-20200407-sample-23_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:19,631 [    INFO] [11/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-3_slice-20200407-slice-1_cell-20200407-sample-3_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:21,978 [    INFO] [12/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-12_slice-20200407-slice-4_cell-20200407-sample-12_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:23,097 [    INFO] [13/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-19_slice-20200407-slice-5_cell-20200407-sample-19_icephys.nwb: 1 issue
+2026-12-12 18:23:23,218 [    INFO] [14/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-16_slice-20200407-slice-5_cell-20200407-sample-16_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:24,900 [    INFO] [15/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-26_slice-20200407-slice-5_cell-20200407-sample-26_icephys.nwb: 1 issue
+2026-12-12 18:23:25,330 [    INFO] [16/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-22_slice-20200407-slice-5_cell-20200407-sample-22_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:30,208 [    INFO] [17/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-14_slice-20200407-slice-5_cell-20200407-sample-14_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:31,239 [    INFO] [18/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-9_slice-20200407-slice-1_cell-20200407-sample-9_icephys.nwb: 1 issue
+2026-12-12 18:23:31,327 [    INFO] [19/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-11_slice-20200407-slice-4_cell-20200407-sample-11_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:33,440 [    INFO] [20/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-21_slice-20200407-slice-5_cell-20200407-sample-21_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:38,271 [    INFO] [21/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-6_slice-20200407-slice-1_cell-20200407-sample-6_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:39,147 [    INFO] [22/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-15_slice-20200407-slice-5_cell-20200407-sample-15_icephys.nwb: 1 issue
+2026-12-12 18:23:39,422 [    INFO] [23/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-24_slice-20200407-slice-5_cell-20200407-sample-24_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:39,811 [    INFO] [24/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-4_slice-20200407-slice-1_cell-20200407-sample-4_icephys.nwb: 1 issue
+2026-12-12 18:23:39,986 [    INFO] [25/185] sub-mouse-INETJ/sub-mouse-INETJ_ses-20200407-sample-13_slice-20200407-slice-5_cell-20200407-sample-13_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:42,025 [    INFO] [26/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-28_slice-20200406-slice-6_cell-20200406-sample-28_icephys.nwb: 1 issue
+2026-12-12 18:23:42,045 [    INFO] [27/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-10_slice-20200406-slice-3_cell-20200406-sample-10_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:45,793 [    INFO] [28/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-32_slice-20200406-slice-6_cell-20200406-sample-32_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:47,845 [    INFO] [29/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-13_slice-20200406-slice-4_cell-20200406-sample-13_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:49,136 [    INFO] [30/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-29_slice-20200406-slice-6_cell-20200406-sample-29_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:50,421 [    INFO] [31/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-31_slice-20200406-slice-6_cell-20200406-sample-31_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:51,874 [    INFO] [32/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-5_slice-20200406-slice-2_cell-20200406-sample-5_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:52,798 [    INFO] [33/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-16_slice-20200406-slice-4_cell-20200406-sample-16_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:53,202 [    INFO] [34/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-30_slice-20200406-slice-6_cell-20200406-sample-30_icephys.nwb: 1 issue
+2026-12-12 18:23:53,477 [    INFO] [35/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-25_slice-20200406-slice-5_cell-20200406-sample-25_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:54,732 [    INFO] [36/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-21_slice-20200406-slice-4_cell-20200406-sample-21_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:23:56,280 [    INFO] [37/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-19_slice-20200406-slice-4_cell-20200406-sample-19_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:00,335 [    INFO] [38/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-6_slice-20200406-slice-2_cell-20200406-sample-6_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:02,707 [    INFO] [39/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-11_slice-20200406-slice-3_cell-20200406-sample-11_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:05,061 [    INFO] [40/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-23_slice-20200406-slice-4_cell-20200406-sample-23_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:05,810 [    INFO] [41/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-27_slice-20200406-slice-5_cell-20200406-sample-27_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:06,000 [    INFO] [42/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-2_slice-20200406-slice-1_cell-20200406-sample-2_icephys.nwb: 1 issue
+2026-12-12 18:24:06,069 [    INFO] [43/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-24_slice-20200406-slice-4_cell-20200406-sample-24_icephys.nwb: 1 issue
+2026-12-12 18:24:06,431 [    INFO] [44/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-22_slice-20200406-slice-4_cell-20200406-sample-22_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:07,026 [    INFO] [45/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-12_slice-20200406-slice-4_cell-20200406-sample-12_icephys.nwb: 1 issue
+2026-12-12 18:24:07,238 [    INFO] [46/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-20_slice-20200406-slice-4_cell-20200406-sample-20_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:13,915 [    INFO] [47/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-17_slice-20200406-slice-4_cell-20200406-sample-17_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:15,721 [    INFO] [48/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-7_slice-20200406-slice-2_cell-20200406-sample-7_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:16,930 [    INFO] [49/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-4_slice-20200406-slice-2_cell-20200406-sample-4_icephys.nwb: 1 issue
+2026-12-12 18:24:17,357 [    INFO] [50/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-3_slice-20200406-slice-1_cell-20200406-sample-3_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:18,989 [    INFO] [51/185] sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-6_slice-20200413-slice-1_cell-20200413-sample-6_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:19,534 [    INFO] [52/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-1_slice-20200406-slice-1_cell-20200406-sample-1_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:21,553 [    INFO] [53/185] sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-18_slice-20200413-slice-2_cell-20200413-sample-18_icephys.nwb: 1 issue
+2026-12-12 18:24:21,627 [    INFO] [54/185] sub-mouse-WPOGH/sub-mouse-WPOGH_ses-20200406-sample-15_slice-20200406-slice-4_cell-20200406-sample-15_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:25,390 [    INFO] [55/185] sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-20_slice-20200413-slice-3_cell-20200413-sample-20_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:27,170 [    INFO] [56/185] sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-22_slice-20200413-slice-3_cell-20200413-sample-22_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:27,679 [    INFO] [57/185] sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-9_slice-20200413-slice-2_cell-20200413-sample-9_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:28,641 [    INFO] [58/185] sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-15_slice-20200413-slice-2_cell-20200413-sample-15_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:30,363 [    INFO] [59/185] sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-17_slice-20200413-slice-2_cell-20200413-sample-17_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:32,438 [    INFO] [60/185] sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-2_slice-20200413-slice-1_cell-20200413-sample-2_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:32,946 [    INFO] [61/185] sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-3_slice-20200413-slice-1_cell-20200413-sample-3_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:33,554 [    INFO] [62/185] sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-23_slice-20200413-slice-3_cell-20200413-sample-23_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:35,377 [    INFO] [63/185] sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-19_slice-20200413-slice-2_cell-20200413-sample-19_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:43,319 [    INFO] [64/185] sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-13_slice-20200413-slice-2_cell-20200413-sample-13_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:45,870 [    INFO] [65/185] sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-16_slice-20200413-slice-2_cell-20200413-sample-16_icephys.nwb: 1 issue
+2026-12-12 18:24:46,093 [    INFO] [66/185] sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-4_slice-20200413-slice-1_cell-20200413-sample-4_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:47,415 [    INFO] [67/185] sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-10_slice-20200413-slice-2_cell-20200413-sample-10_icephys.nwb: 1 issue
+2026-12-12 18:24:47,535 [    INFO] [68/185] sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-1_slice-20200413-slice-1_cell-20200413-sample-1_icephys.nwb: 1 issue
+2026-12-12 18:24:47,692 [    INFO] [69/185] sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-14_slice-20200413-slice-2_cell-20200413-sample-14_icephys.nwb: 1 issue
+2026-12-12 18:24:47,701 [    INFO] [70/185] sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-5_slice-20200413-slice-1_cell-20200413-sample-5_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:48,260 [    INFO] [71/185] sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-11_slice-20200413-slice-2_cell-20200413-sample-11_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:54,028 [    INFO] [72/185] sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-21_slice-20200413-slice-3_cell-20200413-sample-21_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:58,565 [    INFO] [73/185] sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-7_slice-20200413-slice-2_cell-20200413-sample-7_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:24:59,366 [    INFO] [74/185] sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-17_slice-20200410-slice-2_cell-20200410-sample-17_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:00,779 [    INFO] [75/185] sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-28_slice-20200410-slice-3_cell-20200410-sample-28_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:01,158 [    INFO] [76/185] sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-12_slice-20200413-slice-2_cell-20200413-sample-12_icephys.nwb: 1 issue
+2026-12-12 18:25:01,510 [    INFO] [77/185] sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-8_slice-20200410-slice-1_cell-20200410-sample-8_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:01,920 [    INFO] [78/185] sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-1_slice-20200410-slice-1_cell-20200410-sample-1_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:02,392 [    INFO] [79/185] sub-mouse-UEQOU/sub-mouse-UEQOU_ses-20200413-sample-8_slice-20200413-slice-2_cell-20200413-sample-8_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:05,761 [    INFO] [80/185] sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-10_slice-20200410-slice-1_cell-20200410-sample-10_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:09,607 [    INFO] [81/185] sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-2_slice-20200410-slice-1_cell-20200410-sample-2_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:11,969 [    INFO] [82/185] sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-6_slice-20200410-slice-1_cell-20200410-sample-6_icephys.nwb: 1 issue
+2026-12-12 18:25:12,164 [    INFO] [83/185] sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-20_slice-20200410-slice-2_cell-20200410-sample-20_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:14,135 [    INFO] [84/185] sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-18_slice-20200410-slice-2_cell-20200410-sample-18_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:14,861 [    INFO] [85/185] sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-21_slice-20200410-slice-2_cell-20200410-sample-21_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:15,534 [    INFO] [86/185] sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-30_slice-20200410-slice-3_cell-20200410-sample-30_icephys.nwb: 1 issue
+2026-12-12 18:25:15,609 [    INFO] [87/185] sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-22_slice-20200410-slice-2_cell-20200410-sample-22_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:16,570 [    INFO] [88/185] sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-5_slice-20200410-slice-1_cell-20200410-sample-5_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:21,451 [    INFO] [89/185] sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-23_slice-20200410-slice-2_cell-20200410-sample-23_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:23,116 [    INFO] [90/185] sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-13_slice-20200410-slice-1_cell-20200410-sample-13_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:23,554 [    INFO] [91/185] sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-14_slice-20200410-slice-1_cell-20200410-sample-14_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:25,202 [    INFO] [92/185] sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-15_slice-20200410-slice-1_cell-20200410-sample-15_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:26,092 [    INFO] [93/185] sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-24_slice-20200410-slice-3_cell-20200410-sample-24_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:28,441 [    INFO] [94/185] sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-26_slice-20200410-slice-3_cell-20200410-sample-26_icephys.nwb: 1 issue
+2026-12-12 18:25:28,528 [    INFO] [95/185] sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-27_slice-20200410-slice-3_cell-20200410-sample-27_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:29,122 [    INFO] [96/185] sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-4_slice-20200410-slice-1_cell-20200410-sample-4_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:30,580 [    INFO] [97/185] sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-29_slice-20200410-slice-3_cell-20200410-sample-29_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:32,605 [    INFO] [98/185] sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-7_slice-20200410-slice-1_cell-20200410-sample-7_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:34,854 [    INFO] [99/185] sub-mouse-MITSU/sub-mouse-MITSU_ses-20200410-sample-11_slice-20200410-slice-1_cell-20200410-sample-11_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:36,400 [    INFO] [100/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-19_slice-20200414-slice-3_cell-20200414-sample-19_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:38,159 [    INFO] [101/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-16_slice-20200414-slice-3_cell-20200414-sample-16_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:38,714 [    INFO] [102/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-3_slice-20200414-slice-1_cell-20200414-sample-3_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:40,293 [    INFO] [103/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-4_slice-20200414-slice-1_cell-20200414-sample-4_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:41,096 [    INFO] [104/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-15_slice-20200414-slice-3_cell-20200414-sample-15_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:42,465 [    INFO] [105/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-13_slice-20200414-slice-3_cell-20200414-sample-13_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:43,514 [    INFO] [106/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-27_slice-20200414-slice-3_cell-20200414-sample-27_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:47,036 [    INFO] [107/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-18_slice-20200414-slice-3_cell-20200414-sample-18_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:49,527 [    INFO] [108/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-5_slice-20200414-slice-2_cell-20200414-sample-5_icephys.nwb: 1 issue
+2026-12-12 18:25:49,678 [    INFO] [109/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-22_slice-20200414-slice-3_cell-20200414-sample-22_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:50,638 [    INFO] [110/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-23_slice-20200414-slice-3_cell-20200414-sample-23_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:52,077 [    INFO] [111/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-1_slice-20200414-slice-1_cell-20200414-sample-1_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:53,495 [    INFO] [112/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-10_slice-20200414-slice-2_cell-20200414-sample-10_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:55,047 [    INFO] [113/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-21_slice-20200414-slice-3_cell-20200414-sample-21_icephys.nwb: 1 issue
+2026-12-12 18:25:55,148 [    INFO] [114/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-2_slice-20200414-slice-1_cell-20200414-sample-2_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:25:58,265 [    INFO] [115/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-17_slice-20200414-slice-3_cell-20200414-sample-17_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:01,075 [    INFO] [116/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-9_slice-20200414-slice-2_cell-20200414-sample-9_icephys.nwb: 1 issue
+2026-12-12 18:26:01,252 [    INFO] [117/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-14_slice-20200414-slice-3_cell-20200414-sample-14_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:02,778 [    INFO] [118/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-24_slice-20200414-slice-3_cell-20200414-sample-24_icephys.nwb: 1 issue
+2026-12-12 18:26:03,019 [    INFO] [119/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-26_slice-20200414-slice-3_cell-20200414-sample-26_icephys.nwb: 1 issue
+2026-12-12 18:26:03,049 [    INFO] [120/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-8_slice-20200414-slice-2_cell-20200414-sample-8_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:04,582 [    INFO] [121/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-11_slice-20200414-slice-2_cell-20200414-sample-11_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:05,862 [    INFO] [122/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-6_slice-20200414-slice-2_cell-20200414-sample-6_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:10,938 [    INFO] [123/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-7_slice-20200414-slice-2_cell-20200414-sample-7_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:11,517 [    INFO] [124/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-25_slice-20200414-slice-3_cell-20200414-sample-25_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:13,147 [    INFO] [125/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-9_slice-20200408-slice-3_cell-20200408-sample-9_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:13,698 [    INFO] [126/185] sub-mouse-SCEAC/sub-mouse-SCEAC_ses-20200414-sample-12_slice-20200414-slice-3_cell-20200414-sample-12_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:14,854 [    INFO] [127/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-14_slice-20200408-slice-3_cell-20200408-sample-14_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:15,385 [    INFO] [128/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-11_slice-20200408-slice-3_cell-20200408-sample-11_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:18,188 [    INFO] [129/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-4_slice-20200408-slice-2_cell-20200408-sample-4_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:18,665 [    INFO] [130/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-28_slice-20200408-slice-4_cell-20200408-sample-28_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:22,148 [    INFO] [131/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-21_slice-20200408-slice-4_cell-20200408-sample-21_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:22,782 [    INFO] [132/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-12_slice-20200408-slice-3_cell-20200408-sample-12_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:23,608 [    INFO] [133/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-19_slice-20200408-slice-4_cell-20200408-sample-19_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:25,996 [    INFO] [134/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-20_slice-20200408-slice-4_cell-20200408-sample-20_icephys.nwb: 1 issue
+2026-12-12 18:26:26,356 [    INFO] [135/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-5_slice-20200408-slice-2_cell-20200408-sample-5_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:26,763 [    INFO] [136/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-16_slice-20200408-slice-3_cell-20200408-sample-16_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:27,550 [    INFO] [137/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-27_slice-20200408-slice-4_cell-20200408-sample-27_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:30,405 [    INFO] [138/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-7_slice-20200408-slice-2_cell-20200408-sample-7_icephys.nwb: 1 issue
+2026-12-12 18:26:30,865 [    INFO] [139/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-2_slice-20200408-slice-1_cell-20200408-sample-2_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:34,043 [    INFO] [140/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-23_slice-20200408-slice-4_cell-20200408-sample-23_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:36,703 [    INFO] [141/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-8_slice-20200408-slice-3_cell-20200408-sample-8_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:38,433 [    INFO] [142/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-15_slice-20200408-slice-3_cell-20200408-sample-15_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:39,542 [    INFO] [143/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-13_slice-20200408-slice-3_cell-20200408-sample-13_icephys.nwb: 1 issue
+2026-12-12 18:26:39,820 [    INFO] [144/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-6_slice-20200408-slice-2_cell-20200408-sample-6_icephys.nwb: 1 issue
+2026-12-12 18:26:39,873 [    INFO] [145/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-18_slice-20200408-slice-4_cell-20200408-sample-18_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:43,018 [    INFO] [146/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-24_slice-20200408-slice-4_cell-20200408-sample-24_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:44,383 [    INFO] [147/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-1_slice-20200408-slice-1_cell-20200408-sample-1_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:45,854 [    INFO] [148/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-26_slice-20200408-slice-4_cell-20200408-sample-26_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:47,814 [    INFO] [149/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-17_slice-20200408-slice-3_cell-20200408-sample-17_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:49,188 [    INFO] [150/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-3_slice-20200408-slice-1_cell-20200408-sample-3_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:52,285 [    INFO] [151/185] sub-mouse-ZUDOB/sub-mouse-ZUDOB_ses-20200408-sample-25_slice-20200408-slice-4_cell-20200408-sample-25_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:52,720 [    INFO] [152/185] sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-14_slice-20200409-slice-2_cell-20200409-sample-14_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:53,801 [    INFO] [153/185] sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-7_slice-20200409-slice-1_cell-20200409-sample-7_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:54,405 [    INFO] [154/185] sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-13_slice-20200409-slice-2_cell-20200409-sample-13_icephys.nwb: 1 issue
+2026-12-12 18:26:54,639 [    INFO] [155/185] sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-2_slice-20200409-slice-1_cell-20200409-sample-2_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:26:56,575 [    INFO] [156/185] sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-18_slice-20200409-slice-4_cell-20200409-sample-18_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:27:00,617 [    INFO] [157/185] sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-1_slice-20200409-slice-1_cell-20200409-sample-1_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:27:01,604 [    INFO] [158/185] sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-19_slice-20200409-slice-4_cell-20200409-sample-19_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:27:03,184 [    INFO] [159/185] sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-15_slice-20200409-slice-3_cell-20200409-sample-15_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries005' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:27:06,652 [    INFO] [160/185] sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-20_slice-20200409-slice-4_cell-20200409-sample-20_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:27:07,237 [    INFO] [161/185] sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-8_slice-20200409-slice-1_cell-20200409-sample-8_icephys.nwb: 1 issue
+2026-12-12 18:27:07,432 [    INFO] [162/185] sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-12_slice-20200409-slice-2_cell-20200409-sample-12_icephys.nwb: 1 issue
+2026-12-12 18:27:07,637 [    INFO] [163/185] sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-3_slice-20200409-slice-1_cell-20200409-sample-3_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:27:08,300 [    INFO] [164/185] sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-6_slice-20200409-slice-1_cell-20200409-sample-6_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:27:09,555 [    INFO] [165/185] sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-17_slice-20200409-slice-3_cell-20200409-sample-17_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:27:14,212 [    INFO] [166/185] sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-10_slice-20200409-slice-2_cell-20200409-sample-10_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:27:16,477 [    INFO] [167/185] sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-11_slice-20200409-slice-2_cell-20200409-sample-11_icephys.nwb: 1 issue
+2026-12-12 18:27:16,754 [    INFO] [168/185] sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-9_slice-20200409-slice-1_cell-20200409-sample-9_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:27:20,426 [    INFO] [169/185] sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-4_slice-20200409-slice-1_cell-20200409-sample-4_icephys.nwb: 1 issue
+2026-12-12 18:27:20,552 [    INFO] [170/185] sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-7_slice-20200403-slice-2_cell-20200403-sample-7_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:27:22,077 [    INFO] [171/185] sub-mouse-NDKCQ/sub-mouse-NDKCQ_ses-20200409-sample-5_slice-20200409-slice-1_cell-20200409-sample-5_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:27:22,972 [    INFO] [172/185] sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-11_slice-20200403-slice-3_cell-20200403-sample-11_icephys.nwb: 1 issue
+2026-12-12 18:27:23,100 [    INFO] [173/185] sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-14_slice-20200403-slice-4_cell-20200403-sample-14_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:27:26,197 [    INFO] [174/185] sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-12_slice-20200403-slice-4_cell-20200403-sample-12_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:27:29,026 [    INFO] [175/185] sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-9_slice-20200403-slice-2_cell-20200403-sample-9_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:27:29,603 [    INFO] [176/185] sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-3_slice-20200403-slice-1_cell-20200403-sample-3_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:27:31,710 [    INFO] [177/185] sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-13_slice-20200403-slice-4_cell-20200403-sample-13_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:27:32,618 [    INFO] [178/185] sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-4_slice-20200403-slice-1_cell-20200403-sample-4_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:27:35,093 [    INFO] [179/185] sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-5_slice-20200403-slice-2_cell-20200403-sample-5_icephys.nwb: 1 issue
+2026-12-12 18:27:35,362 [    INFO] [180/185] sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-10_slice-20200403-slice-3_cell-20200403-sample-10_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:27:36,423 [    INFO] [181/185] sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-2_slice-20200403-slice-1_cell-20200403-sample-2_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:27:36,817 [    INFO] [182/185] sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-1_slice-20200403-slice-1_cell-20200403-sample-1_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:27:39,127 [    INFO] [183/185] sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-8_slice-20200403-slice-2_cell-20200403-sample-8_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:27:40,493 [    INFO] [184/185] sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-6_slice-20200403-slice-2_cell-20200403-sample-6_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/icephys.py:248: UserWarning: Stimulus description 'NA' for IZeroClampSeries 'CurrentClampSeries010' is ignored and will be set to 'N/A' as per NWB 2.3.0.
+  warnings.warn(
+2026-12-12 18:27:41,373 [    INFO] [185/185] sub-mouse-KIYRP/sub-mouse-KIYRP_ses-20200403-sample-16_slice-20200403-slice-4_cell-20200403-sample-16_icephys.nwb: 1 issue
+2026-12-12 18:27:42,748 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 370
+By severity:
+  WARNING: 185
+  INFO: 185
+By validator:
+  dandi: 185
+  nwbinspector: 185
+By standard:
+  DANDI-LAYOUT: 185
+  N/A: 185
+2026-12-12 18:27:42,749 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.12-18.22.45Z-4136.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-12 18:27:43,667 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.12-18.27.43Z-45418.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/000035/000035/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000035/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-12T18:27:46+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0: dandi validate (streaming) of Dandiset 000035 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000035 --output ./derivatives bash './code/run.sh' '.' '000035' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000035/draft/dandiset.yaml?versionId=f5996hN5bPQKGeLtCxVfy1qo2ZVGFtAW'
+Log files location: ./logs/duct_
+Wall Clock Time: 307.026 sec
+Memory Peak Usage (RSS): 2.8 GB
+Memory Average Usage (RSS): 2.5 GB
+Virtual Memory Peak Usage (VSZ): 5.5 TB
+Virtual Memory Average Usage (VSZ): 1.6 TB
+Memory Peak Percentage: 16.10%
+Memory Average Percentage: 14.03%
+CPU Peak Usage: 482.80%
+Average CPU Usage: 268.74%
+
